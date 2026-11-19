@@ -104,19 +104,21 @@ convertThermalImages <- function(input_dir,
   invisible(tiffs)
 }
 
-# Example, full workflow:
-# source("convertThermalImages.R")
-# source("correctTemperatureDrift.R")
-#
+#Example, full workflow:
+source("convertThermalImages.R")
+source("correctTemperatureDrift.R")
 
 convertThermalImages(
-  input_dir  = "C:/Users/sotop/Documents/thermalImagery/TIR",
-  output_dir = "C:/Users/sotop/Documents/thermalImagery/TIR_celsius"
+  input_dir  = "D:/Cowichan_Thermal/Combined_Thermal",
+  output_dir = "D:/Cowichan_Thermal/Combined_Thermal_converted_PS"
   # emissivity = 0.98, distance = 25, ambient_temp = 18, reflected_temp = 18
 )
 
-# drift_log <- correctTemperatureDrift(
-#   drift_data_csv  = "C:/Users/sotop/Documents/thermalImagery/bucket_calibration.csv",
-#   raster_filepath = "C:/Users/sotop/Documents/thermalImagery/TIR_celsius",
-#   output_location = "C:/Users/sotop/Documents/thermalImagery/TIR_corrected"
-# )
+drift_log <- correctTemperatureDrift(
+  drift_data_csv  = "D:/Cowichan_Thermal/Cowichan_R_Wrixons_UAV_Temp_Calibration.csv",
+  raster_filepath = "D:/Cowichan_Thermal/Combined_Thermal_converted_PS",
+  output_location = "D:/Cowichan_Thermal/TIR_Corrected"
+)
+
+
+
