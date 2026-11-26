@@ -117,7 +117,7 @@ convertThermalImages(
 drift_log <- correctTemperatureDrift(
   drift_data_csv  = "D:/Cowichan_Thermal/Cowichan_R_Wrixons_UAV_Temp_Calibration.csv",
   raster_filepath = "D:/Cowichan_Thermal/Combined_Thermal_converted_PS",
-  output_location = "D:/Cowichan_Thermal/TIR_Corrected"
+  output_location = "D:/Cowichan_Thermal/TIR_DriftCorrected_20261123"
 )
 
 
